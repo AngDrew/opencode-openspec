@@ -1,0 +1,40 @@
+{
+  "name": "opencode-openspec",
+  "version": "1.0.0",
+  "description": "OpenCode plugin for OpenSpec workflow management",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "node dist/test/tools.test.js",
+    "test:compile": "tsc && node dist/test/tools.test.js"
+  },
+  "keywords": ["opencode", "openspec", "plugin"],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "files": [
+    "dist/",
+    "src/skills/",
+    "README.md"
+  ],
+  "dependencies": {
+    "@opencode-ai/plugin": "^1.0.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  },
+  "peerDependencies": {
+    "opencode-ai": ">=1.0.110"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AngDrew/opencode-openspec.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AngDrew/opencode-openspec/issues"
+  },
+  "homepage": "https://github.com/AngDrew/opencode-openspec#readme"
+}
